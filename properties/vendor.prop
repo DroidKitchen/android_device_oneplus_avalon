@@ -1,6 +1,9 @@
 # Bluetooth
 bluetooth.device.default_name=OnePlus Nord 4
 
+# Device name
+ro.product.marketname=OnePlus Nord 4
+
 # Display
 vendor.display.aspect_ratio_threshold=1
 
