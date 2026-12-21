@@ -10,10 +10,10 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from avalon device
 $(call inherit-product, device/oneplus/avalon/device.mk)
 
-# Inherit some common Lineage stuff.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+# Inherit some common Matrixx stuff.
+$(call inherit-product, vendor/matrixx/config/common_full_phone.mk)
 
-PRODUCT_NAME := lineage_avalon
+PRODUCT_NAME := matrixx_avalon
 PRODUCT_DEVICE := avalon
 PRODUCT_MANUFACTURER := OnePlus
 PRODUCT_BRAND := OnePlus
@@ -29,14 +29,14 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     SystemDevice=OP5E93L1 \
     SystemName=CPH2661
 
-#MIST-OS FLAGS
+# Matrixx Flags
 
-MISTOS_MAINTAINER := AlexLZ
-TARGET_ENABLE_BLUR := true
-TARGET_PREBUILT_LAWNCHAIR_LAUNCHER := true
-TARGET_USES_MINI_GAPPS := true
+MATRIXX_MAINTAINER := AlexLZ
+TARGET_INCLUDE_MATLOG := true
+TARGET_CUSTOM_UDFPS := true
+WITH_GMS := true
+TARGET_INCLUDE_PIXEL_LAUNCHER := true
 TARGET_DEFAULT_PIXEL_LAUNCHER := false
-TARGET_HAS_UDFPS := true
-WITH_GMS=true
-EXTRA_UDFPS_ANIMATIONS := true
-TARGET_SUPPORTS_QUICK_TAP := true
+WITH_GMS_COMMS_SUITE := true
+WITH_GMS_AICORE := true
+WITH_BCR := true
